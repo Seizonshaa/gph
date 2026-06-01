@@ -1,0 +1,18 @@
+Google Ads internal changes added while keeping the existing visual theme:
+
+1. Added tracking placeholders to HTML pages.
+2. Added conversion placeholder to thank-you.html.
+3. Added focused landing pages using the existing site theme:
+   - book-publishing-services.html
+   - childrens-book-publishing.html
+   - book-editing-services.html
+4. Added shorter lead forms on landing pages.
+5. Added FAQ sections on landing pages.
+6. Added terms.html if missing.
+7. Added refund-policy.html if missing.
+8. Kept original website pages and styling intact.
+
+Before running ads:
+- Replace AW-XXXXXXXXXX and CONVERSION_LABEL with your actual Google Ads tag IDs.
+- Confirm forms save/send leads correctly on your hosting backend.
+- Use thank-you.html as your conversion page.
